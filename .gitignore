@@ -36,3 +36,4 @@ tmp/
 
 # macOS
 *.DS_Store
+src/main/resources/META-INF/resources/webpreview-nocache-share-jar/br/com/dgcloud/components/preview/web-preview.min.js

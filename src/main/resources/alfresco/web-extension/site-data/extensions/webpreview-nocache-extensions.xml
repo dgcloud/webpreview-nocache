@@ -1,0 +1,14 @@
+<extension>
+  <modules>
+    <module>
+      <id>WebPreview NoCache</id>
+      <auto-deploy>true</auto-deploy>
+      <customizations>
+        <customization>
+          <targetPackageRoot>org.alfresco.components.preview</targetPackageRoot>
+          <sourcePackageRoot>br.com.dgcloud.components.preview</sourcePackageRoot>
+        </customization>
+      </customizations>
+    </module>
+  </modules>
+</extension>
